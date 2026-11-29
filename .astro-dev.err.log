@@ -1,0 +1,3 @@
+[31m[1m19:16:05[22m [ERROR] [vite][39m [31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Projects\Ai DeepFake Detection System\sample\audio\authentic-voice-sample.wav'[39m
+[31m[1m19:16:05[22m [ERROR] [vite][39m [31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Projects\Ai DeepFake Detection System\sample\audio\cloned-voice-sample.wav'[39m
+[31m[1m19:16:53[22m [ERROR] [vite][39m [31mfile watcher error: EBUSY: resource busy or locked, watch 'C:\Projects\Ai DeepFake Detection System\sample\video\authentic-clip-sample.mp4'[39m

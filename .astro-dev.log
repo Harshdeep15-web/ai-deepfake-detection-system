@@ -1,0 +1,44 @@
+
+> ai-deepfake-detection-system@0.0.1 dev
+> astro dev --port 4321
+
+[34m▶ Astro collects anonymous usage data.[39m
+  This information helps us improve Astro.
+  Run "astro telemetry disable" to opt-out.
+  [36m[4mhttps://astro.build/telemetry[24m[39m
+
+[2m19:11:09[22m [34m[vite][39m connected.
+[2m19:11:09[22m [34m[types][39m Generated [2m7ms[22m
+[2m19:11:09[22m [34m[vite][39m connected.
+[2m19:11:10[22m [34m[vite][39m Re-optimizing dependencies because vite config has changed
+[42m[1m astro [22m[49m [32mv7.4.13[39m [2mready in[22m 25055 [2mms[22m
+[2m┃[22m Local    [36mhttp://localhost:4321/[39m
+[2m┃[22m Network  [2muse --host to expose[22m
+[2m19:11:12[22m [32mwatching for file changes...[39m
+[2m19:11:13[22m [34m[vite][39m [optimizer] bundling dependencies...
+[2m19:11:22[22m [34m[200][39m / [2m150ms[22m
+[2m19:11:22[22m [33m[404][39m /scripts/auth.js [2m18ms[22m
+[2m19:11:24[22m [33m[404][39m /favicon.svg [2m2ms[22m
+[2m19:11:27[22m [34m[200][39m / [2m16ms[22m
+[2m19:11:27[22m [33m[404][39m /scripts/auth.js [2m3ms[22m
+[2m19:11:31[22m [34m[200][39m / [2m23ms[22m
+[2m19:11:31[22m [33m[404][39m /scripts/auth.js [2m4ms[22m
+[2m19:20:38[22m [34m[200][39m / [2m169ms[22m
+[2m19:20:38[22m [33m[404][39m /scripts/auth.js [2m13ms[22m
+[2m19:21:21[22m [34m[200][39m /detect [2m153ms[22m
+[2m19:21:22[22m [33m[404][39m /scripts/auth.js [2m4ms[22m
+[2m19:31:21[22m [34m[watch][39m src/pages/detect.astro
+[2m19:31:35[22m [34m[watch][39m src/pages/detect.astro
+[2m19:33:32[22m [34m[200][39m / [2m169ms[22m
+[2m19:33:32[22m [33m[404][39m /scripts/auth.js [2m10ms[22m
+[2m19:33:33[22m [34m[200][39m / [2m16ms[22m
+[2m19:33:33[22m [33m[404][39m /scripts/auth.js [2m3ms[22m
+[2m19:33:36[22m [34m[200][39m /detect [2m73ms[22m
+[2m19:33:36[22m [33m[404][39m /scripts/auth.js [2m3ms[22m
+[2m19:35:35[22m [34m[watch][39m src/pages/detect.astro
+[2m19:35:36[22m [34m[200][39m /detect [2m79ms[22m
+[2m19:35:36[22m [33m[404][39m /scripts/auth.js [2m10ms[22m
+[2m19:36:22[22m [34m[200][39m / [2m108ms[22m
+[2m19:36:22[22m [33m[404][39m /scripts/auth.js [2m2ms[22m
+[2m19:36:40[22m [34m[200][39m /detect [2m13ms[22m
+[2m19:36:41[22m [33m[404][39m /scripts/auth.js [2m2ms[22m
